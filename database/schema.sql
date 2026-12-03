@@ -1,0 +1,10 @@
+-- =============================================================================
+-- Script khởi tạo cơ sở dữ liệu TLU Coffee Management System (MySQL 8.0+)
+-- Phụ trách: TV1
+-- Nhiệm vụ: Định nghĩa 5 bảng chuẩn hóa:
+--   1. users       : Tài khoản người dùng (admin / staff)
+--   2. categories  : Danh mục đồ uống / món ăn
+--   3. menu_items  : Thông tin món, giá, đường dẫn ảnh, trạng thái
+--   4. orders      : Hóa đơn bán hàng (mã đơn, tổng tiền, thanh toán, trạng thái)
+--   5. order_items : Chi tiết từng món trong hóa đơn
+-- =============================================================================

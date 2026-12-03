@@ -1,0 +1,8 @@
+-- =============================================================================
+-- Dữ liệu mẫu (Seed Data) cho TLU Coffee Management System
+-- Phụ trách: TV1
+-- Nhiệm vụ: Chèn dữ liệu mẫu ban đầu gồm:
+--   - Tài khoản mẫu: 1 Admin, 2 Staff (mật khẩu đã hash bằng bcrypt)
+--   - Danh mục mẫu & ~15 món ăn/đồ uống phổ biến
+--   - ~20 hóa đơn mẫu để phục vụ kiểm thử lịch sử đơn và biểu đồ thống kê
+-- =============================================================================
